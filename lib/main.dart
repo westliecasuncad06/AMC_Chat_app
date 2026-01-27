@@ -18,7 +18,7 @@ class ChatApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'AMC Cardenas - Gemini AI',
+      title: 'AMC Casuncad - Gemini AI',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         // --- Applying the Dark Theme ---
